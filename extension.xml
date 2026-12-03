@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<extension name="openpa_designitalia">
+    <metadata>
+        <name>openpa_designitalia</name>
+        <version>1.36.2</version>
+        <status>community</status>
+        <copyright>Copyright (C) OpencontentCoop; Copyright (C) 2026 7x</copyright>
+        <license>as stated by the original authors</license>
+        <info_url>https://github.com/se7enxweb/openpa_designitalia</info_url>
+    </metadata>
+</extension>

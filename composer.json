@@ -1,7 +1,7 @@
 {
     "name": "opencontent/openpa_designitalia-ls",
-    "description": "Opencontent OpenPA DesignItalia",
-    "type": "ezpublish-legacy-extension",
+    "description": "Opencontent OpenPA DesignItalia Official Community Project: usable with Exponential 6 after review; not yet in the App Store.",
+    "type": "exponential-extension",
     "authors": [        
         {
             "name": "OpenContent",
@@ -15,6 +15,7 @@
         "opencontent/openpa-ls": "*"
     },
     "extra": {
+        "exponential": { "status": "community" },
         "ezpublish-legacy-extension-name": "openpa_designitalia"
     }
 }
